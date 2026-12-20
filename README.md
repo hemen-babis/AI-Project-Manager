@@ -1,110 +1,147 @@
-# AI Project Manager
+# AI-Driven Project Manager
 
-AI Project Manager is a web-based tool designed to help manage projects with AI-powered assistance. This application allows users to create projects, track milestones, and interact with an AI assistant to handle project management queries. Additionally, it features automatic email notifications to team members and clients.
+A web-based project management application that integrates artificial intelligence to assist teams with project planning, milestone tracking, communication, and workflow management.
+
+The application combines a Flask backend, Gemini-powered AI assistance, MongoDB storage, and automated email notifications.
 
 ## Features
 
-- **Project Creation & Management:** Add project goals, deadlines, milestones, team members, and clients.
-- **AI Assistance:** Interact with the AI to get insights and advice related to your project.
-- **Email Notifications:** Automatically send updates via Mailjet to team members and clients.
-- **Chat with AI:** Chat interface to query project details or ask for management assistance.
-- **CSV Uploads:** Easily manage large teams or clients by uploading their details via CSV.
+### Project Management
 
-## Installation
+- Project creation and management
+- Goal and deadline tracking
+- Milestone management
+- Team member and client management
+- CSV uploads for team and client information
 
-### Clone the repository:
+### AI-Powered Assistance
 
-```bash
-git clone https://github.com/yourusername/ai-project-manager.git
+- Context-aware project management assistance
+- AI-generated project recommendations
+- Interactive chat interface
+- Project-related question answering
+
+### Communication
+
+- Automated email notifications
+- Team and client updates
+- Project-related communication through Mailjet
+
+## System Architecture
+
+- Frontend: HTML, CSS, Bootstrap, JavaScript
+- Backend: Python and Flask
+- Database: MongoDB
+- AI Integration: Gemini API
+- Email Notifications: Mailjet API
+
+## My Contributions
+
+As an AI engineer working with a team of 12, I contributed to backend development and AI integration.
+
+- Developed backend functionality using Python and Flask.
+- Integrated the Gemini API for context-aware project management assistance.
+- Supported AI-powered project workflows.
+- Collaborated with team members to integrate backend services and application features.
+
+## Project Structure
+
+```text
+AI-Project-Manager/
+├── app/
+│   ├── __init__.py
+│   ├── routes.py
+│   ├── gemini_integration.py
+│   └── templates/
+├── static/
+├── tests/
+├── config.py
+├── requirements.txt
+├── run.py
+└── README.md
 ```
 
-### Navigate to the project directory:
+## Getting Started
+
+### Prerequisites
+
+- Python
+- MongoDB
+- Gemini API key
+- Mailjet API credentials
+
+### Installation
+
+Clone the repository:
 
 ```bash
-cd ai-project-manager
+git clone https://github.com/hemen-babis/AI-Project-Manager.git
+cd AI-Project-Manager
 ```
 
-### Set up and activate the virtual environment:
+Create a virtual environment:
 
-- On macOS/Linux:
-    ```bash
-    python3 -m venv venv
-    source venv/bin/activate
-    ```
-- On Windows:
-    ```bash
-    python -m venv venv
-    .\venv\Scripts\activate
-    ```
+```bash
+python -m venv venv
+```
 
-### Install the required packages:
+Activate the environment on macOS or Linux:
+
+```bash
+source venv/bin/activate
+```
+
+On Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Set up environment variables:
+Create a local `.env` file:
 
-Create a `.env` file in the project root and configure the following environment variables:
-
-```
+```env
+GEMINI_API_KEY=your_gemini_api_key
 MAILJET_API_KEY=your_mailjet_api_key
 MAILJET_SECRET_KEY=your_mailjet_secret_key
-GEMINI_API_KEY=your_gemini_api_key
 FLASK_APP=run.py
-FLASK_ENV=development
 ```
 
-### Run the application:
+Configure MongoDB according to the application settings.
+
+Run the application:
 
 ```bash
 flask run
 ```
 
-The application will be available at `http://127.0.0.1:5000/`.
+Open the application at:
 
-## Usage
+http://127.0.0.1:5000
 
-### Creating a Project
+## Future Improvements
 
-1. Navigate to the project creation form.
-2. Fill out the project goal, deadlines, milestones, team members, and clients (manually or via CSV upload).
-3. Click "Start Project" to create the project and trigger email notifications.
+- AI-powered task prioritization
+- Automated task assignment
+- Project analytics dashboard
+- Role-based access control
+- Calendar integration
+- Expanded automated testing
 
-### Interacting with the AI
+## Project Information
 
-1. In the chat section, ask any project management-related question.
-2. The AI will respond with information related to the project context.
+- Team Size: 12
+- Role: AI Engineer
 
-## Project Structure
+## Contributor
 
-```
-ai_project_manager/
-│
-├── app/
-│   ├── __init__.py               # Flask app initialization
-│   ├── routes.py                 # Routes for the application
-│   ├── gemini_integration.py      # Integration with Gemini AI
-│   └── templates/                # HTML templates for the frontend
-│
-├── static/                       # Static files (CSS, JS, images)
-│
-├── tests/                        # Unit tests
-│
-├── config.py                     # Application configuration
-├── .env                          # Environment variables (not in version control)
-├── .gitignore                    # Files to be ignored in git commits
-├── README.md                     # Project documentation
-├── requirements.txt              # Python dependencies
-└── run.py                        # Flask application entry point
-```
+Hemen Babis
 
-## Technologies Used
-
-- **Flask:** Backend framework to build and serve the application.
-- **Mailjet API:** Email notifications to team members and clients.
-- **Gemini API:** AI assistant to manage and answer project-related queries.
-- **MongoDB:** Database used to store project information.
-- **HTML/CSS (Bootstrap):** Frontend styling and responsive design.
-- **JavaScript (AJAX):** Real-time interaction with the AI for a chat-like experience.
-```
+- [GitHub](https://github.com/hemen-babis)
+- [LinkedIn](https://linkedin.com/in/hemen-babis)
+- [Portfolio](https://hemenbabis.com)
